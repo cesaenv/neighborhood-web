@@ -30,11 +30,11 @@
         "estado": "publicado"
       },
       "instagram": {
-        "estado": "pendiente",
-        "post_id": null
+        "estado": "publicado",
+        "post_id": "18145649269628213"
       },
       "facebook": {
-        "estado": "pendiente",
+        "estado": "error",
         "post_id": null
       }
     }
