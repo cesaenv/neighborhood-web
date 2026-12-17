@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-nieve-en-el-pueblo",
+    "fecha": "2026-12-01",
+    "anio": "2026",
+    "categoria": "naturaleza",
+    "categoriaLabel": "Naturaleza",
+    "periodo": "Diciembre 2026",
+    "emoji": "🌿",
+    "titulo": "Nieve en el pueblo",
+    "tituloLargo": "Nieve en el pueblo",
+    "descripcion": "Nuestro pueblo nevado, con el riachuelo bajando entre muros de piedra, los tejados blancos y el cielo nublado dejando pasar un poco de luz, es el escenario de nuestro paseo invernal.",
+    "tags": [
+      "Pueblos",
+      "Invierno",
+      "Nieve",
+      "Humor",
+      "Turismo rural"
+    ],
+    "imagen": "assets/img/actividades/2026-nieve-en-el-pueblo/01.jpg",
+    "imagenAlt": "Nieve en el pueblo",
+    "imgStyle": "",
+    "fotoPlaceholder": "Foto de nieve en el pueblo",
+    "imagenes": [
+      "assets/img/actividades/2026-nieve-en-el-pueblo/01.jpg",
+      "assets/img/actividades/2026-nieve-en-el-pueblo/02.jpg"
+    ],
+    "publicacion": {
+      "web": {
+        "estado": "publicado"
+      },
+      "instagram": {
+        "estado": "omitido",
+        "post_id": null
+      },
+      "facebook": {
+        "estado": "pendiente",
+        "post_id": null
+      }
+    }
+  },
+  {
     "id": "2026-cena-mundial",
     "fecha": "2026-07-15",
     "anio": "2026",
