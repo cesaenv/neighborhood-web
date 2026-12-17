@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-nieve-en-el-pueblo",
+    "fecha": "2026-12-01",
+    "anio": "2026",
+    "categoria": "naturaleza",
+    "categoriaLabel": "Naturaleza",
+    "periodo": "Diciembre 2026",
+    "emoji": "🌿",
+    "titulo": "Nieve en el pueblo",
+    "tituloLargo": "Nieve en el pueblo",
+    "descripcion": "La fotografía muestra un paisaje rural cubierto de nieve bajo un cielo nublado, con un brillo suave en la zona donde se encuentra el sol. Por el centro discurre un riachuelo con agua en movimiento, flanqueado por muros de piedra y zonas nevadas. A la izquierda se aprecian construcciones de piedra con tejados inclinados nevados, un banco y un farol en la fachada; a la derecha se observa una casa de piedra con ventanas oscuras y, al fondo, una ladera arbolada y con bancales de piedra cubiertos de nieve. En la parte superior atraviesan varios cables de lado a lado.",
+    "tags": [
+      "Pueblos",
+      "Invierno",
+      "Nieve",
+      "Humor",
+      "Turismo rural"
+    ],
+    "imagen": "assets/img/actividades/2026-nieve-en-el-pueblo/01.jpg",
+    "imagenAlt": "Nieve en el pueblo",
+    "imgStyle": "",
+    "fotoPlaceholder": "Foto de nieve en el pueblo",
+    "imagenes": [
+      "assets/img/actividades/2026-nieve-en-el-pueblo/01.jpg",
+      "assets/img/actividades/2026-nieve-en-el-pueblo/02.jpg"
+    ],
+    "publicacion": {
+      "web": {
+        "estado": "publicado"
+      },
+      "instagram": {
+        "estado": "pendiente",
+        "post_id": null
+      },
+      "facebook": {
+        "estado": "pendiente",
+        "post_id": null
+      }
+    }
+  },
+  {
     "id": "2026-cena-mundial",
     "fecha": "2026-07-15",
     "anio": "2026",
